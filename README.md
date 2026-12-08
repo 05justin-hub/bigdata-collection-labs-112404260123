@@ -11,3 +11,4 @@
 | Lab 1 静态页面与 API 数据采集 | [`lab01/`](lab01/) | Notebook、实验报告、采集数据、证据截图 |
 | Lab 2 动态渲染页面采集与 MySQL 存储 | [`lab02/`](lab02/) | Notebook、实验报告、采集数据、证据截图 |
 | Lab 3 QQ 邮箱采集（Playwright 版） | [`lab03/`](lab03/) | Notebook、实验报告、脱敏数据、证据截图（隐私数据不上传） |
+| Lab 4 古诗词采集（Scrapy 版） | [`lab04/`](lab04/) | Scrapy工程、实验报告、核对Notebook、CSV/JSON数据、证据截图 |
